@@ -1,1 +1,1 @@
-Welcome to the rpg wiki!
+# Welcome to the rpg wiki!
